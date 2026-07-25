@@ -3,6 +3,16 @@
 A PostgreSQL-based Database Management System for managing **Clients, Purchases, Items, and Purchase Details** using SQL.
 
 ---
+---
+
+# 🎥 Live Project Demonstration
+
+📹 **Watch the complete execution of the Data Digger project:**  
+
+👉 **Video Link:**  
+https://drive.google.com/file/d/1cbIpnRfdS42_MpqNpv-428DNt3-L3pJV/view?usp=drive_link
+
+---
 
 # 📌 Project Overview
 
