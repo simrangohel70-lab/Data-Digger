@@ -3,7 +3,6 @@
 A PostgreSQL-based Database Management System for managing **Clients, Purchases, Items, and Purchase Details** using SQL.
 
 ---
----
 
 # 🎥 Live Project Demonstration
 
