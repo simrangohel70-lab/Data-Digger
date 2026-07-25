@@ -183,21 +183,6 @@ These relationships are maintained using **Foreign Keys**, ensuring data consist
 
 ---
 
-# 📸 Output Screenshots
-
-Add screenshots of:
-
-- 📷 Database Creation
-- 📷 Clients Table
-- 📷 Purchases Table
-- 📷 Items Table
-- 📷 PurchaseDetails Table
-- 📷 Aggregate Function Results
-- 📷 Top 3 Most Ordered Products
-- 📷 Delete Operation Output
-
----
-
 # 🎓 Learning Outcomes
 
 Through this project, I learned how to:
